@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://viaestetic.com/", "permanent": false }
+  ]
+}
